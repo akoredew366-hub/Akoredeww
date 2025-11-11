@@ -1,0 +1,143 @@
+/* Custom Styles for Marley Couture Portfolio */
+
+/* Color Palette Variables */
+:root {
+    --base-color: #fffaf6;
+    --accent-color: #FF69B4;
+    --text-color: #1b1b1b;
+    --hover-color: #FF1493;
+}
+
+/* Font Families */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Navbar Styles */
+#navbar {
+    transition: background-color 0.3s ease;
+}
+
+#navbar.scrolled {
+    background-color: rgba(255, 250, 246, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero Section */
+#home {
+    background-attachment: fixed;
+}
+
+/* Collection Items */
+.collection-item {
+    transition: all 0.3s ease;
+}
+
+.collection-item.hidden {
+    opacity: 0;
+    transform: scale(0.8);
+}
+
+.collection-item.visible {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Form Styles */
+#contact-form input:focus,
+#contact-form textarea:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 2px rgba(228, 193, 184, 0.2);
+}
+
+/* Scroll to Top Button */
+#scroll-to-top {
+    transition: opacity 0.3s ease;
+}
+
+#scroll-to-top.show {
+    opacity: 1;
+}
+
+/* Theme Toggle */
+#theme-toggle {
+    transition: background-color 0.3s ease;
+}
+
+/* Dark Mode Styles */
+body.dark {
+    --base-color: #1b1b1b;
+    --text-color: #fffaf6;
+    background-color: var(--base-color);
+    color: var(--text-color);
+}
+
+body.dark #navbar {
+    background-color: rgba(27, 27, 27, 0.95);
+}
+
+body.dark .shadcn-btn {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+body.dark .shadcn-input,
+body.dark .shadcn-textarea {
+    background-color: rgba(255, 255, 255, 0.05);
+    border-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+/* Custom Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    #home h1 {
+        font-size: 2.5rem;
+    }
+
+    #home p {
+        font-size: 1.125rem;
+    }
+
+    .collection-item {
+        margin-bottom: 2rem;
+    }
+}
+
+/* Utility Classes */
+.text-accent {
+    color: var(--accent-color);
+}
+
+.bg-accent {
+    background-color: var(--accent-color);
+}
+
+.hover-accent:hover {
+    color: var(--hover-color);
+}
+
+.bg-hover:hover {
+    background-color: var(--hover-color);
+}
