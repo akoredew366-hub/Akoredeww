@@ -1,0 +1,37 @@
+{
+  "images": [
+    {
+      "src": "https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?w=800&q=80",
+      "caption": "Monochrome Elegance"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?w=800&q=80",
+      "caption": "Street Style"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80",
+      "caption": "Layered Looks"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1558769132-cb1aea1f1c85?w=800&q=80",
+      "caption": "Casual Sophistication"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=800&q=80",
+      "caption": "Modern Minimalism"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?w=800&q=80",
+      "caption": "Urban Explorer"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1618453292459-4f4e0c277a42?w=800&q=80",
+      "caption": "Sustainable Fashion"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1564859228273-274232fdb516?w=800&q=80",
+      "caption": "Effortless Style"
+    }
+  ],
+  "hasMore": false
+}

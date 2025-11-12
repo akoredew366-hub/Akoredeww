@@ -1,0 +1,40 @@
+{
+  "testimonials": [
+    {
+      "name": "Ava Martinez",
+      "photo": "https://i.pravatar.cc/150?img=1",
+      "quote": "Perfect fit and exceptional quality. The attention to detail is remarkable.",
+      "rating": 5
+    },
+    {
+      "name": "Jordan Chen",
+      "photo": "https://i.pravatar.cc/150?img=13",
+      "quote": "Finally found a brand that understands minimalist design. Every piece is a staple.",
+      "rating": 5
+    },
+    {
+      "name": "Taylor Brooks",
+      "photo": "https://i.pravatar.cc/150?img=5",
+      "quote": "The techwear collection is incredible. Functional, stylish, and built to last.",
+      "rating": 5
+    },
+    {
+      "name": "Morgan Lee",
+      "photo": "https://i.pravatar.cc/150?img=9",
+      "quote": "Sustainable fashion that doesn't compromise on style. Highly recommend!",
+      "rating": 5
+    },
+    {
+      "name": "Casey Williams",
+      "photo": "https://i.pravatar.cc/150?img=12",
+      "quote": "The fitting service was exceptional. They really care about getting it right.",
+      "rating": 5
+    },
+    {
+      "name": "Alex Thompson",
+      "photo": "https://i.pravatar.cc/150?img=8",
+      "quote": "Best investment in my wardrobe. Quality pieces that elevate every outfit.",
+      "rating": 5
+    }
+  ]
+}

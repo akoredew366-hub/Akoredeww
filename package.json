@@ -1,0 +1,23 @@
+{
+  "name": "loner-wrld",
+  "version": "1.0.0",
+  "description": "Modern Minimalist Clothing Brand Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx tailwindcss -i ./src/styles.css -o ./dist/output.css --watch",
+    "build": "npx tailwindcss -i ./src/styles.css -o ./dist/output.css --minify",
+    "serve": "npx http-server . -p 8080 -o",
+    "test": "node tests/form-validation.test.js"
+  },
+  "keywords": ["fashion", "clothing", "ecommerce"],
+  "author": "Loner Wrld",
+  "license": "MIT",
+  "devDependencies": {
+    "tailwindcss": "^3.4.1",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.33"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

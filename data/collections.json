@@ -1,0 +1,94 @@
+{
+  "collections": [
+    {
+      "id": "urban",
+      "title": "Urban Basics",
+      "desc": "Minimal everyday wear for the modern urbanite",
+      "images": [
+        "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80"
+      ],
+      "tags": ["basics", "minimal"],
+      "features": [
+        "Premium organic cotton",
+        "Timeless silhouettes",
+        "Versatile color palette"
+      ]
+    },
+    {
+      "id": "tech",
+      "title": "Techwear",
+      "desc": "Functional, weatherproof performance wear",
+      "images": [
+        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+        "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80"
+      ],
+      "tags": ["tech", "performance"],
+      "features": [
+        "Water-resistant fabrics",
+        "Strategic pocket placement",
+        "Breathable construction"
+      ]
+    },
+    {
+      "id": "capsule",
+      "title": "Seasonal Capsule",
+      "desc": "Limited edition drops for discerning collectors",
+      "images": [
+        "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+        "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
+      ],
+      "tags": ["limited", "seasonal"],
+      "features": [
+        "Exclusive designs",
+        "Limited quantities",
+        "Seasonal color stories"
+      ]
+    },
+    {
+      "id": "essentials",
+      "title": "Core Essentials",
+      "desc": "Foundation pieces for every wardrobe",
+      "images": [
+        "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80",
+        "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"
+      ],
+      "tags": ["basics", "minimal"],
+      "features": [
+        "Classic cuts",
+        "Neutral tones",
+        "Year-round wearability"
+      ]
+    },
+    {
+      "id": "outerwear",
+      "title": "Technical Outerwear",
+      "desc": "Weather protection meets modern design",
+      "images": [
+        "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+        "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&q=80"
+      ],
+      "tags": ["tech", "performance"],
+      "features": [
+        "Insulated layers",
+        "Windproof materials",
+        "Adjustable features"
+      ]
+    },
+    {
+      "id": "accessories",
+      "title": "Minimalist Accessories",
+      "desc": "Thoughtful details to complete your look",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+        "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80"
+      ],
+      "tags": ["basics", "minimal", "limited"],
+      "features": [
+        "Handcrafted quality",
+        "Sustainable materials",
+        "Functional design"
+      ]
+    }
+  ]
+}

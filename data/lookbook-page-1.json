@@ -1,0 +1,53 @@
+{
+  "images": [
+    {
+      "src": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80",
+      "caption": "Urban Basics Collection - Spring 2025"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&q=80",
+      "caption": "Minimalist Aesthetic"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=800&q=80",
+      "caption": "Everyday Essentials"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80",
+      "caption": "Techwear Performance"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80",
+      "caption": "Functional Design"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=800&q=80",
+      "caption": "Classic Silhouettes"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+      "caption": "Timeless Style"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+      "caption": "Technical Outerwear"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=800&q=80",
+      "caption": "Weather Protection"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+      "caption": "Minimalist Accessories"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=800&q=80",
+      "caption": "Thoughtful Details"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800&q=80",
+      "caption": "Contemporary Fashion"
+    }
+  ],
+  "hasMore": true
+}

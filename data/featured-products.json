@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "essential-tee",
+      "name": "Essential Tee",
+      "description": "Premium organic cotton t-shirt with perfect drape",
+      "price": 45,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"
+    },
+    {
+      "id": "tech-jacket",
+      "name": "Tech Jacket",
+      "description": "Water-resistant shell with breathable construction",
+      "price": 195,
+      "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80"
+    },
+    {
+      "id": "minimal-pants",
+      "name": "Minimal Pants",
+      "description": "Tailored fit with stretch comfort",
+      "price": 89,
+      "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=800&q=80"
+    },
+    {
+      "id": "urban-hoodie",
+      "name": "Urban Hoodie",
+      "description": "Heavyweight fleece with modern silhouette",
+      "price": 125,
+      "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=800&q=80"
+    },
+    {
+      "id": "capsule-shirt",
+      "name": "Capsule Shirt",
+      "description": "Limited edition button-up in seasonal colors",
+      "price": 98,
+      "image": "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=800&q=80"
+    },
+    {
+      "id": "essential-bag",
+      "name": "Essential Bag",
+      "description": "Minimalist crossbody with premium leather",
+      "price": 145,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80"
+    }
+  ]
+}
